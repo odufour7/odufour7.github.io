@@ -13,23 +13,23 @@ My academic journey has consistently been about understanding how people behave.
 
 ## Academic background
 
-- **2026-present** · Postdoctoral Associate, Department of Mathematics, Virginia Tech, Blacksburg, United States.
+- **2026-present** · Postdoctoral Associate, Department of Mathematics, Virginia Tech, United States.
 - **2021-2024** · PhD in Physics, Université Claude Bernard Lyon 1, France. [Doctoral thesis on pedestrian crowd modelling](https://theses.hal.science/tel-04953804).
 - **2020-2021** · Research Engineer, Laboratoire de Physique de l’École Normale Supérieure, Paris, France.
-- **2018-2020** · MSc in Physics of Complex Systems, international programme in Trieste, Turin and Paris.
+- **2018-2020** · MSc in [Physics of Complex Systems](https://physics-complex-systems.fr/), international track in Trieste, Turin and Paris.
 
 
 ## Teaching and Supervision
 
-- **Fall 2026** · Taught *MATH 1214 - Preparation for Calculus* to 37 undergraduate students at Virginia Tech.
+- **Fall 2026** · Taught *MATH 1214 - Preparation for Calculus* to 37 undergraduate students at Virginia Tech, United States.
 - **May-June 2026** · Assembled and supervised a team of 17 undergraduates responsible for participant recruitment and experimental assistance during a study of stress and evacuation behaviour at *The Cube*, Virginia Tech, United States.
 - **May-July 2024** · Supervised a three-month undergraduate research internship on *Stop-and-go waves in single-file pedestrian dynamics* within the MMCI group at the Institute of Light and Matter, Lyon, France.
 - **December 2022** · Coordinated a field study of crowd dynamics during the Festival of Lights in Lyon, France, leading a team two undergraduate interns and 25 volunteers.
 
 ## Awards
 
-- **2025** · [PhD Thesis Prize in Complex Systems](http://css-fr.org/prix-de-these-2025/), French Complex Systems Society.
-- **2025** · [Audience Award](https://indico.in2p3.fr/event/33760/page/4217-oeuvres-selectionnees) for *Couple*, Art in la Doua, Lyon.
+- **2025** · [PhD Thesis Prize in Complex Systems](http://css-fr.org/prix-de-these-2025/), French Complex Systems Society, France.
+- **2025** · [Scientific Artwork Award](https://indico.in2p3.fr/event/33760/page/4217-oeuvres-selectionnees) for *Couple*, Art in la Doua, Lyon, France.
 
 
 ## Outreach activities
