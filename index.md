@@ -4,7 +4,7 @@ layout: homepage
 
 ## About me
 
-My academic journey has consistently been about understanding how people behave. It began during my Master’s internship, followed by a one-year contract as a research engineer at the physics laboratory of the École normale supérieure (ENS Ulm) in Paris, where I studied individual-level thought processes under the supervision of Rava Azeredo da Silveira. I then devoted my PhD thesis to crowd and traffic dynamics at the Institut Lumière Matière at the University of Lyon 1 (France) with Alexandre Nicolas, and at the University of Wuppertal (Germany) with Antoine Tordeux. Finally, as a **postdoctoral associate** at Virginia Tech (USA), I am continuing to investigate the links between *human behaviour* and the *physical dynamics of crowds*. Under the supervision of Nicole Abaid (Virginia Tech) and Alethea Barbaro (TU Delft), I combine experiments and modelling to study how [stress affects collective movements and how it propagates between individuals](https://news.vt.edu/videos/k/2024/06/1_lc4zs64j.html).
+My academic journey has consistently been about understanding how people behave. It began during my Master’s internship, followed by a one-year contract as a research engineer at the physics laboratory of the École normale supérieure (ENS Ulm) in Paris, where I studied individual-level thought processes under the supervision of Rava Azeredo da Silveira. I then devoted my PhD thesis to crowd and traffic dynamics at the Institut Lumière Matière at the University of Lyon 1 (France) with Alexandre Nicolas, and at the University of Wuppertal (Germany) with Antoine Tordeux. Finally, as a **postdoctoral associate** at Virginia Tech (United States), I am continuing to investigate the links between *human behaviour* and the *physical dynamics of crowds*. Under the supervision of Nicole Abaid (Virginia Tech) and Alethea Barbaro (TU Delft), I combine experiments and modelling to study how [stress affects collective movements and how it propagates between individuals](https://news.vt.edu/videos/k/2024/06/1_lc4zs64j.html).
 
 
 ## Publications
@@ -13,7 +13,7 @@ My academic journey has consistently been about understanding how people behave.
 
 ## Academic background
 
-- **2026-present** · Postdoctoral Associate, Department of Mathematics, Virginia Tech, Blacksburg, USA.
+- **2026-present** · Postdoctoral Associate, Department of Mathematics, Virginia Tech, Blacksburg, United States.
 - **2021-2024** · PhD in Physics, Université Claude Bernard Lyon 1, France. [Doctoral thesis on pedestrian crowd modelling](https://theses.hal.science/tel-04953804).
 - **2020-2021** · Research Engineer, Laboratoire de Physique de l’École Normale Supérieure, Paris, France.
 - **2018-2020** · MSc in Physics of Complex Systems, international programme in Trieste, Turin and Paris.
