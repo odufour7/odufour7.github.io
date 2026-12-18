@@ -1,0 +1,45 @@
+# --- Data and assets ---
+*.pdf
+*._*.txt
+*._*.csv
+
+# --- Dependencies & Packages ---
+node_modules/
+vendor/
+venv/
+.venv/
+
+# --- Build Outputs & Compiled Files ---
+dist/
+build/
+out/
+*.o
+*.exe
+*.class
+__pycache__/
+*.py[cod]
+
+# --- Environment Variables & Secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- Logs & Temporary Files ---
+logs/
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.swp
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE & Editor Settings ---
+.vscode/
+.idea/
+*.sublime-workspace

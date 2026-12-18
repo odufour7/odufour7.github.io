@@ -1,0 +1,29 @@
+title: Oscar Dufour
+position: Postdoctoral Associate
+department: Department of Mathematics
+department_link: https://math.vt.edu/
+affiliation: Virginia Tech
+affiliation_link: https://math.vt.edu/people/faculty/dufour-oscar.html
+location: Blacksburg, Virginia, USA
+email: oscard@vt.edu
+avatar: /assets/img/oscar-dufour.jpg
+orcid: https://orcid.org/0000-0003-1543-4912
+github_link: https://github.com/odufour7
+linkedin: https://www.linkedin.com/in/dufour-oscar-7b7ba394/
+
+# Adress of personal website.
+url: "https://odufour7.github.io"
+baseurl: ""
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+sass:
+  style: compressed
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - LICENSE-Minimal-Light.txt

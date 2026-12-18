@@ -1,0 +1,251 @@
+// Réglages personnels. Modifier ici plutôt que dans les fichiers du thème.
+$accent: #6b2687;
+$ink: #211d26;
+$line: #e5dfe8;
+$photo-width: 164px;
+
+body {
+  color: #3d3942;
+  font-family: "Crimson Pro", Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.47;
+}
+h1,
+h2,
+h3,
+strong {
+  color: $ink;
+  font-weight: 600;
+}
+h1 {
+  margin: 12px 0 8px;
+  font-size: 2rem;
+}
+h2 {
+  margin: 1.6em 0 0.5em;
+  scroll-margin-top: 1.25rem;
+}
+main > h2:first-child {
+  margin-top: 0;
+}
+a,
+summary {
+  color: $accent;
+}
+a:hover,
+a:focus-visible {
+  color: #41175c;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 2px solid $accent;
+  outline-offset: 3px;
+}
+main > ul {
+  padding-left: 1.2em;
+}
+main > ul > li {
+  margin-bottom: 0.1em;
+  padding-left: 0.15em;
+  line-height: 1.1;
+}
+main > ul > li::marker {
+  color: $accent;
+}
+
+// Profil et menu
+.wrapper {
+  display: flow-root;
+}
+header,
+section {
+  padding-top: 3.25rem;
+}
+header {
+  line-height: 1.35;
+}
+header .image.avatar img {
+  width: $photo-width;
+  height: $photo-width * 1.12;
+  object-fit: cover;
+  object-position: 50% 23%;
+  border-radius: 19%;
+  padding: 5px;
+  border: 1px solid $line;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.08);
+}
+.location {
+  color: #65606a;
+  margin-top: 0.45rem;
+  font-size: 1rem;
+}
+.mail {
+  display: inline-block;
+  font:
+    1rem/1.45 "Ubuntu Mono",
+    monospace;
+  margin: 0.4rem 0 0.85rem;
+  color: #393340;
+}
+.nav,
+.profiles,
+.end {
+  display: flex;
+  flex-wrap: wrap;
+  font:
+    0.91rem/1.45 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  gap: 0.6rem 1.15rem;
+}
+.nav {
+  border-bottom: 1px solid $line;
+  margin-bottom: 1.6rem;
+  padding-bottom: 0.8rem;
+}
+.nav a {
+  color: #504555;
+}
+.profiles {
+  gap: 0.5rem 0.75rem;
+  justify-content: center;
+  align-items: center;
+}
+.profiles a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  min-width: 32px;
+}
+.end {
+  border-top: 1px solid $line;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  justify-content: space-between;
+  align-items: start;
+}
+.end details {
+  max-width: 76%;
+}
+summary {
+  cursor: pointer;
+  margin-bottom: 0.4rem;
+}
+
+// Liste des articles
+.publications {
+  margin-top: 0.8em;
+  ol.bibliography > li {
+    margin: 0;
+    padding: 1.1em 0;
+    border-bottom: 1px solid $line;
+    &:first-child {
+      padding-top: 0.2em;
+    }
+    &:last-child {
+      padding-bottom: 0;
+      border: 0;
+    }
+    .pub-row {
+      align-items: flex-start;
+      gap: 1.2em;
+    }
+    .figure {
+      flex: 0 0 24%;
+    }
+    .teaser {
+      box-sizing: border-box;
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 9rem;
+      object-fit: contain;
+      margin: 0.2rem 0 0;
+      border: 1px solid $line;
+      border-radius: 5px;
+      padding: 5px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+    .title {
+      font-size: 1.1em;
+      line-height: 1.18;
+      font-weight: 600;
+      margin: 0 0 0.35em;
+    }
+    .author,
+    .periodical {
+      font-size: 0.95em;
+      line-height: 1.33;
+      margin-top: 0.25em;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.65rem;
+      a.btn {
+        border: 1px solid #cbbad3;
+        border-radius: 4px;
+        padding: 0.2em 0.6em;
+        color: $accent;
+        font:
+          0.875rem/1.45 Arial,
+          sans-serif;
+        &:hover {
+          background: $accent;
+          border-color: $accent;
+          color: white;
+          text-decoration: none;
+        }
+      }
+    }
+
+  }
+}
+@media screen and (min-width: 961px) {
+  header {
+    position: sticky;
+    top: 0;
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+  }
+}
+@media screen and (max-width: 960px) {
+  div.wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  header {
+    padding: 0.75rem 0 1.25rem;
+  }
+  section {
+    padding-top: 1.1rem;
+  }
+  header .image.avatar img {
+    width: 118px;
+    height: 133px;
+  }
+  .nav {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 480px) {
+  .publications ol.bibliography > li .figure {
+    width: 29%;
+    float: right;
+    margin: 0 0 0.5rem 0.8rem;
+  }
+  .publications li {
+    display: flow-root;
+  }
+  .nav {
+    gap: 0.55rem 0.9rem;
+  }
+  .end details {
+    max-width: 100%;
+  }
+}

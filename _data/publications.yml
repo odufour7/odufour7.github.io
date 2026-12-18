@@ -1,0 +1,46 @@
+main:
+  - title: "Noise-induced instability of uniform flow in single-file traffic systems"
+    authors: "Oscar Dufour, Alexandre Nicolas, David Rodney, Jakob Cordes, Andreas Schadschneider and Antoine Tordeux"
+    journal: "PNAS Nexus"
+    reference: "5, pgag101 (2026)"
+    doi: "10.1093/pnasnexus/pgag101"
+    image: /assets/img/publications/traffic.jpg
+    alt: "Traffic regimes as a function of density and noise intensity."
+
+  - title: "LEMONS: An open-source platform to generate non-circular, anthropometry-based pedestrian shapes and simulate their mechanical interactions in two dimensions"
+    authors: "Oscar Dufour, Maxime Stapelle and Alexandre Nicolas"
+    journal: "SciPost Physics Codebases"
+    reference: "67 (2026)"
+    doi: "10.21468/SciPostPhysCodeb.67"
+    image: /assets/img/publications/lemons.png
+    alt: "A crowd of 150 simulated pedestrians in LEMONS."
+    links:
+      - label: Code
+        url: https://github.com/Crowd-Mechanics/LEMONS
+      - label: Documentation
+        url: https://lemons.readthedocs.io/en/latest/
+      - label: App
+        url: https://lemons.streamlit.app/
+
+  - title: "Dense Crowd Dynamics and Pedestrian Trajectories: A Multiscale Field Dataset from the Festival of Lights in Lyon"
+    authors: "Oscar Dufour, Huu-Tu Dang, Jakob Cordes, Raphael Korbmacher, Mohcine Chraibi, Benoit Gaudou, Alexandre Nicolas and Antoine Tordeux"
+    journal: "Scientific Data"
+    reference: "12, 718 (2025)"
+    doi: "10.1038/s41597-025-04732-3"
+    image: /assets/img/publications/lyon.png
+    alt: "Views of the crowd on Place des Terreaux in Lyon."
+    links:
+      - label: Dataset
+        url: https://zenodo.org/records/13830435
+      - label: MADRAS project
+        url: https://www.madras-crowds.eu/
+      - label: Data App
+        url: https://madras-data-app.streamlit.app/
+
+  - title: "Fixational eye movements as active sensation for high visual acuity"
+    authors: "Trang-Anh E. Nghiem, Jenny L. Witten, Oscar Dufour, Wolf M. Harmening and Rava Azeredo da Silveira"
+    journal: "Proceedings of the National Academy of Sciences"
+    reference: "122, e2416266122 (2025)"
+    doi: "10.1073/pnas.2416266122"
+    image: /assets/img/publications/vision.jpg
+    alt: "Retinal responses to small eye movements during fixation."
