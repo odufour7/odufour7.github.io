@@ -22,7 +22,7 @@ My academic journey has consistently been about understanding how people behave.
 ## Teaching and Supervision
 
 - **Fall 2026** · Taught *MATH 1214 - Preparation for Calculus* to 37 undergraduate students at Virginia Tech, United States.
-- **May-June 2026** · Assembled and supervised a team of 17 undergraduates responsible for participant recruitment and experimental assistance during a study of stress and evacuation behaviour at *The Cube*, Virginia Tech, United States.
+- **May-June 2026** · Assembled and supervised a team of 17 undergraduates responsible for participant recruitment and experimental assistance during a study of stress and evacuation behaviour at [*The Cube*](https://icat.vt.edu/studios/mac/the-cube.html), Virginia Tech, United States.
 - **May-July 2024** · Supervised a three-month undergraduate research internship on *Stop-and-go waves in single-file pedestrian dynamics* within the MMCI group at the Institute of Light and Matter, Lyon, France.
 - **December 2022** · Coordinated a field study of crowd dynamics during the Festival of Lights in Lyon, France, leading a team two undergraduate interns and 25 volunteers.
 
