@@ -233,7 +233,7 @@ summary {
     justify-content: center;
   }
 }
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 680px) {
   .publications ol.bibliography > li .figure {
     width: 29%;
     float: right;
@@ -247,5 +247,17 @@ summary {
   }
   .end details {
     max-width: 100%;
+  }
+}
+// Largeur du site sur ordinateur
+@media screen and (min-width: 561px) {
+  .wrapper {
+    width: calc(100% - 48px);
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  section {
+    width: calc(100% - 310px);
   }
 }

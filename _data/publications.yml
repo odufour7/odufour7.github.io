@@ -3,6 +3,7 @@ main:
     authors: "Oscar Dufour, Alexandre Nicolas, David Rodney, Jakob Cordes, Andreas Schadschneider and Antoine Tordeux"
     journal: "PNAS Nexus"
     reference: "5, pgag101 (2026)"
+    year: 2026
     doi: "10.1093/pnasnexus/pgag101"
     image: /assets/img/publications/traffic.jpg
     alt: "Traffic regimes as a function of density and noise intensity."
@@ -14,6 +15,7 @@ main:
     doi: "10.21468/SciPostPhysCodeb.67"
     image: /assets/img/publications/lemons.png
     alt: "A crowd of 150 simulated pedestrians in LEMONS."
+    year: 2026
     links:
       - label: Code
         url: https://github.com/Crowd-Mechanics/LEMONS
@@ -26,6 +28,7 @@ main:
     authors: "Oscar Dufour, Huu-Tu Dang, Jakob Cordes, Raphael Korbmacher, Mohcine Chraibi, Benoit Gaudou, Alexandre Nicolas and Antoine Tordeux"
     journal: "Scientific Data"
     reference: "12, 718 (2025)"
+    year: 2025
     doi: "10.1038/s41597-025-04732-3"
     image: /assets/img/publications/lyon.png
     alt: "Views of the crowd on Place des Terreaux in Lyon."
@@ -41,6 +44,7 @@ main:
     authors: "Trang-Anh E. Nghiem, Jenny L. Witten, Oscar Dufour, Wolf M. Harmening and Rava Azeredo da Silveira"
     journal: "Proceedings of the National Academy of Sciences"
     reference: "122, e2416266122 (2025)"
+    year: 2025
     doi: "10.1073/pnas.2416266122"
     image: /assets/img/publications/vision.jpg
     alt: "Retinal responses to small eye movements during fixation."
