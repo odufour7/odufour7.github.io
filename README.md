@@ -14,7 +14,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-The website will be available at http://localhost:4000.
+The website will be available at <http://localhost:4000>.
 
 ## Acknowledgements
 

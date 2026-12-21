@@ -1,0 +1,4 @@
+# Fallback only. _config.yml takes precedence.
+# Avoid contacting the GitHub API when the layout renders site.description.
+repository: odufour7/odufour7.github.io
+description: Personal website

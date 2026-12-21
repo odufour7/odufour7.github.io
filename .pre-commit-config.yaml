@@ -1,0 +1,73 @@
+minimum_pre_commit_version: "4.7.0"
+default_install_hook_types: [pre-commit, pre-push]
+default_stages: [pre-commit]
+exclude: '(^|/)(_site|\.jekyll-cache|\.sass-cache|\.bundle|vendor|node_modules|\.venv|venv|dist|build|out)/'
+
+fail_fast: true # Stop running other hooks even if one fails
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-merge-conflict
+        args: [--assume-in-merge]
+      - id: check-case-conflict
+      - id: check-symlinks
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: [--maxkb=5120, --enforce-all]
+        stages: [pre-commit]
+      - id: fix-byte-order-marker
+        files: '\.(md|markdown|html?|s?css|ya?ml|json|cjs|mjs)$'
+      - id: mixed-line-ending
+        args: [--fix=lf]
+        files: '\.(md|markdown|html?|s?css|ya?ml|json|cjs|mjs)$'
+      - id: trailing-whitespace
+        args: ["--markdown-linebreak-ext=md,markdown"]
+        files: '\.(md|markdown|html?|s?css|ya?ml|json|cjs|mjs)$'
+        stages: [pre-commit]
+      - id: end-of-file-fixer
+        files: '\.(md|markdown|html?|s?css|ya?ml|json|cjs|mjs)$'
+        stages: [pre-commit]
+      - id: check-yaml
+      - id: check-json
+
+  - repo: local
+    hooks:
+      - id: prettier
+        name: Prettier (Liquid, HTML, Markdown, YAML, CSS, SCSS)
+        language: unsupported
+        entry: .quality/node_modules/.bin/prettier --write --log-level warn
+        files: '\.(md|markdown|html?|s?css|ya?ml|json|cjs|mjs)$'
+        exclude: '(^|/)package-lock\.json$'
+        require_serial: true
+
+      - id: stylelint
+        name: Stylelint (CSS, SCSS)
+        language: unsupported
+        entry: node .quality/stylelint.mjs
+        files: '\.s?css$'
+        require_serial: true
+
+      - id: markdownlint
+        name: Markdownlint
+        language: unsupported
+        entry: .quality/node_modules/.bin/markdownlint-cli2 --fix
+        files: '\.(md|markdown)$'
+        require_serial: true
+
+      - id: cspell
+        name: CSpell (English and French)
+        language: unsupported
+        entry: .quality/node_modules/.bin/cspell --config .quality/cspell.json --no-progress --show-suggestions
+        files: '\.(md|markdown|html?|s?css|ya?ml)$'
+        exclude: '^(\.github/|\.quality/|\.pre-commit-config\.yaml$)'
+        require_serial: true
+
+      - id: jekyll-site
+        name: Jekyll build, HTML, internal links and images
+        language: unsupported
+        entry: bundle exec ruby .quality/check-site.rb
+        stages: [pre-push]
+        pass_filenames: false
+        always_run: true
